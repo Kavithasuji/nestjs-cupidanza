@@ -2,13 +2,13 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Mail, Send } from 'lucide-react';
 
+
 const Newsletter: React.FC = () => {
   const [email, setEmail] = useState('');
   const [isSubmitted, setIsSubmitted] = useState(false);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    console.log('Newsletter subscription:', email);
     setIsSubmitted(true);
     setTimeout(() => setIsSubmitted(false), 3000);
     setEmail('');
@@ -69,5 +69,4 @@ const Newsletter: React.FC = () => {
     </section>
   );
 };
-
 export default Newsletter;
